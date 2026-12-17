@@ -1,0 +1,54 @@
+description,merchant,category,remote,confidence,reason
+ADIDAS MUSCAT,Adidas,Shopping & Retail,0,high,sportswear brand store
+AIRBNB DUBAI,Airbnb,Travel & Transport,1,high,holiday rental booking site
+AL FAIR,Al Fair,Groceries,0,high,supermarket chain in Oman
+AL HAYAT CLINIC,Al Hayat Clinic,Healthcare,0,high,medical clinic
+AL MAHA STATION,Al Maha,Fuel,0,high,petrol station chain in Oman
+AL RAVI RESTAURANT,Al Ravi Restaurant,Food & Dining,0,high,restaurant
+AL SHIFA PHARMACY,Al Shifa Pharmacy,Healthcare,0,high,pharmacy
+BABA SALEM RESTAURANT,Baba Salem Restaurant,Food & Dining,0,high,restaurant
+BOOKING.COM,Booking.com,Travel & Transport,1,high,hotel booking site
+BOOM CAFE,Boom Cafe,Food & Dining,0,high,café
+CARREFOUR,Carrefour,Groceries,0,high,hypermarket chain
+CENTREPOINT MUSCAT,Centrepoint,Shopping & Retail,0,high,department store chain
+DECATHLON MUSCAT,Decathlon,Shopping & Retail,0,high,sports goods retailer
+DONATION PORTAL,Donation Portal,Charity & Donations,0,high,online donation payment
+DUNKIN DONUTS MUSCAT,Dunkin',Food & Dining,0,high,coffee and doughnut chain
+EXTRA ELECTRONICS,Extra,Shopping & Retail,0,high,electronics retailer
+FILLI CAFE,Filli Cafe,Food & Dining,0,high,café chain
+FUNTAZMO,Funtazmo,Entertainment,0,medium,name suggests a family entertainment centre
+GULF INSURANCE,Gulf Insurance,Insurance,0,high,insurance company
+IMPERIAL KITCHEN,Imperial Kitchen,Food & Dining,0,high,restaurant
+KFC MUSCAT,KFC,Food & Dining,0,high,fast food chain
+KHEDMAH,Khedmah,Utilities & Government,0,high,government services payment platform
+LAAM,Laam,Shopping & Retail,1,high,online fashion store
+LULU HYPERMARKET,Lulu Hypermarket,Groceries,0,high,hypermarket chain
+MAKEMYTRIP,MakeMyTrip,Travel & Transport,1,high,online travel agency
+MARHABA LOUNGE,Marhaba Lounge,Travel & Transport,0,medium,likely the airport lounge service; could be a café
+MARRIOTT HOTEL DUBAI,Marriott Hotel Dubai,Travel & Transport,0,high,hotel
+MCDONALDS MUSCAT,McDonald's,Food & Dining,0,high,fast food chain
+MEAT MOOT,Meat Moot,Food & Dining,0,medium,sounds like a grill restaurant; could be a butcher
+MUSCAT FESTIVAL,Muscat Festival,Entertainment,0,high,annual festival
+NAMA WATER,Nama Water,Utilities & Government,0,high,water utility
+NAMSHI,Namshi,Shopping & Retail,1,high,online fashion store
+NOON FOOD,Noon Food,Food Delivery,0,high,food delivery app
+OIFC,OIFC,Utilities & Government,0,low,unclear abbreviation; possibly a bill-payment portal
+OMAN OIL STATION,Oman Oil,Fuel,0,high,petrol station chain in Oman
+OMANAIR,Oman Air,Travel & Transport,0,high,airline
+OMANTEL,Omantel,Telecom,0,high,telecom operator
+OOREDOO OMAN,Ooredoo,Telecom,0,high,telecom operator
+OTAXI,Otaxi,Travel & Transport,0,high,taxi app in Oman
+PADEL COURT MUSCAT,Padel Court,Entertainment,0,high,sports venue
+REVEAL CAFE,Reveal Cafe,Food & Dining,0,high,café
+ROUND TABLE CAFE,Round Table Cafe,Food & Dining,0,high,café
+SHELL OMAN,Shell,Fuel,0,high,petrol station chain
+SOURDOUGH RESTAURANT,Sourdough Restaurant,Food & Dining,0,high,restaurant
+SPAR SUPERMARKET,Spar,Groceries,0,high,supermarket chain
+STARBUCKS MUSCAT,Starbucks,Food & Dining,0,high,coffee chain
+SUBWAY MUSCAT,Subway,Food & Dining,0,high,sandwich chain
+TALABAT,Talabat,Food Delivery,0,high,food delivery app
+TALABAT PRO,Talabat,Food Delivery,0,high,food delivery app subscription
+VOX CINEMAS,Vox Cinemas,Entertainment,0,high,cinema chain
+WINDROSE CAFE,Windrose Cafe,Food & Dining,0,high,café
+ZAKAT FUND,Zakat Fund,Charity & Donations,0,high,zakat donation
+ZARA MUSCAT,Zara,Shopping & Retail,0,high,fashion retailer
